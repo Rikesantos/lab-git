@@ -1,0 +1,15 @@
+name: Pipeline DevOps
+
+on:
+  push:
+
+jobs:
+  job_01:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Passo 1
+        run: echo "Executando pipeline"
+
+      - name: Passo 2
+        run: echo "Pipeline funcionando com sucesso"
